@@ -1,5 +1,3 @@
-# Healthcare-Data-Analysis
-Healthcare dataset analysis using Python (Colab project)
 # 🧠 Healthcare Data Analysis (Mental Health Dataset)
 
 ## 📌 Project Overview
